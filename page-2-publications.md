@@ -20,6 +20,8 @@ You can find my publications on [Google Scholar](https://scholar.google.com/cita
 ## Edited Proceedings
 1. David Chaves-Fraga, Anastasia Dimou, **Christophe Debruyne**, Enrique Iglesias, Adrián Martínez, and Sitt Min Oo, editors. Proceedings of the 7th International Workshop on Knowledge Graph Construction (KGCW 2026) co-located with the Extended Semantic Web Conference 2026 (ESWC 2026), Dubrovnik, Croatia, May 10, 2026, volume 4245 of CEUR Workshop Proceedings. CEUR-WS.org, 2026
 
+1. **Christophe Debruyne**, Enayat Rajabi, Somayeh Kafaie, Amna Dridi, Edlira Vakaj, Cecilia Zanni-Merk, Mohamed Ragab, Shahrom Sohi, Juli ́an Rojas, Ghislain Atemezing, Cornelis Bouter, Diego Rincon-Yanez, Fabio Gil-Zuluaga, Martino Pulici, Michael Cochez, Arild Waaler, Evgeny Kharlamov, Sanju Tiwari, Jennifer D’Souza, Daniel Dobriy, S ̈oren Auer, and Naveen Lamba, editors. Joint Proceedings of the SEMANTiCS 2026 Workshops UKG, SAGE, Sem4Tra, SKGi, and SymGenAI4Sci (SEMANTiCS-WS 2026) co-located with 22nd International Conference on Semantic Systems (SEMANTiCS 2026), Ghent, Belgium, September 15, 2026, volume 4292 of CEUR Workshop Proceedings. CEUR-WS.org, 2026
+
 1. **Christophe Debruyne**, Enayat Rajabi, and Somayeh Kafaie, editors. First international workshop on users and knowledge graphs. In David Chaves-Fraga, Ivan Heibi, Daniel Garijo, Diego Collarana, Angelo A. Salatino, and Sahar Vahdati, editors, Joint Proceedings of Posters, Demos, Workshops, and Tutorials of the 21st International Conference on Semantic Systems co-located with 21st International Conference on Semantic Systems (SEMANTiCS 2025), Vienna, Austria, September 3-5, 2025, volume 4064 of CEUR Workshop Proceedings. CEUR-WS.org, 2025
 
 1. David Chaves-Fraga, Ioannis Dasoulas, **Christophe Debruyne**, Anastasia Dimou, Umutcan Serles, and Dylan Van Assche, editors. Proceedings of the 6th International Workshop on Knowledge Graph Construction co-located with 22nd Extended Semantic Web Conference (ESWC 2025), Portoroz, Slovenia, June 1, 2025, volume 3999 of CEUR Workshop Proceedings. CEUR-WS.org, 2025
@@ -258,11 +260,9 @@ Education, 17(5):984-997, 2024 [📄](/papers/2024-ase-accepted.pdf)
 > Invited non peer-reviewed post-proceedings paper based on an ENDORSE 2023 abstract
 
 ## Posters and Demos
-1. Corentin Michaux and **Christophe Debruyne**. A Functional and Distributed RML Processor [📄](/papers/2026-09-semantics-poster-1-preprint.pdf) [🖼️](/papers/2026-09-semantics-poster-1-poster.pdf)
->  Accepted at SEMANTiCS 2026 Posters and Demos
+1. Corentin Michaux and **Christophe Debruyne**. A functional and distributed RML processor. In Eleni Ilkou, Genet Asefa Gesese, Marta Sabou, Heiko Paulheim, Cogan Shimizu, Annette ten Teije, Beyza Yaman, Rosa Filgueira, Blerina Spahiu, Sahar Vahdati, and Angelo A. Salatino, editors, Companion Volume of the 22nd International Conference on Semantic Systems (SEMANTiCS-C 2026), Ghent, Belgium, September 15-17, 2026, volume 4293 of CEUR Workshop Proceedings. CEUR-WS.org, 2026 [📄](/papers/2026-09-semantics-poster-1-preprint.pdf) [🖼️](/papers/2026-09-semantics-poster-1-poster.pdf)
 
-1. Phearun Ol, Deperias Kerre, **Christophe Debruyne**, Dona Valy, and Sotheany Nou. Assessing the Viability of an OBDA Approach to Integrating Databases into a Virtual Knowledge Graph for Research Management at ITC  [📄](/papers/2026-09-semantics-poster-2-preprint.pdf) [🖼️](/papers/2026-09-semantics-poster-2-poster.pdf)
-    > Accepted at SEMANTiCS 2026 Posters and Demos
+1. Phearun Ol, Deperias Kerre, Christophe Debruyne, Dona Valy, and Sotheany Nou. Assessing the viability of an OBDA approach to integrating databases into a virtual knowledge graph for research management at ITC. In Eleni Ilkou, Genet Asefa Gesese, Marta Sabou, Heiko Paulheim, Cogan Shimizu, Annette ten Teije, Beyza Yaman, Rosa Filgueira, Blerina Spahiu, Sahar Vahdati, and Angelo A. Salatino, editors, Companion Volume of the 22nd International Conference on Semantic Systems (SEMANTiCS-C 2026), Ghent, Belgium, September 15-17, 2026, volume 4293 of CEUR Workshop Proceedings. CEUR-WS.org, 2026 [📄](/papers/2026-09-semantics-poster-2-preprint.pdf) [🖼️](/papers/2026-09-semantics-poster-2-poster.pdf)
     > Nominated for Best Poster
 
 1. Jakub Duchateau and **Christophe Debruyne**. OWL2Graffoo: Import Ontology in diagrams.net with Graffoo
