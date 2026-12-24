@@ -40,6 +40,15 @@ remote_theme: jekyll/minima
 
 # Build settings
 minima:
+  # Pages in the navigation bar; other pages are published but not listed there.
+  nav_pages:
+    - index.md
+    - page-2-publications.md
+    - page-3-outreach.md
+    - page-4-group.md
+    - page-5-teaching.md
+    - page-6-thesistopics.md
+    - page-7-blog.md
   social_links:
     - { icon: github,         url: "https://github.com/chrdebru" }
     - { icon: google-scholar,  url: "https://scholar.google.com/citations?user=nx2KW_IAAAAJ" }
@@ -73,3 +82,5 @@ exclude:
   - 404.md
   - courses/
   - cats.html
+  - erasmus/generate_guide.py
+  - erasmus/guide-template.md

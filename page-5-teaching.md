@@ -42,6 +42,10 @@ permalink: /teaching/
  | ULiège | Lecturer "Advanced Databases" (MSc)
  | ULiège | Co-lecturer "Data Science Project" (MSc)
 
+## Incoming Exchange Students
+
+I am the academic coordinator for incoming exchange students in Computer Science and Data Science at ULiège. Please consult the [course guide for 2026-2027](/erasmus/2026-2027/) when selecting your courses.
+
 ## Tutorials and Online Material
 
 Over the years, I have developed course material and tutorials which have been well received by students, the public, and industry. I migrated some of those to GitHub for the wider public. Here you can find some of the material:
