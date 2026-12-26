@@ -10,7 +10,11 @@ If you wish to enroll as an exchange student in CS and/or DS at the [Montefiore 
 
 The role of an incoming coordinator is to ensure that your program complies with the rules set out by the Faculty of Applied Sciences, avoids timetable conflicts, respects prerequisites, avoids too many corequisites, and is feasible. The goal of this guide is to help you select courses for your exchange program.
 
-First, at the Faculty of Applied Sciences (FSA), exchange students must follow these guidelines.
+{% include exchange-general-info.md %}
+
+## Rules for Selecting Courses
+
+At the Faculty of Applied Sciences (FSA), exchange students must follow these guidelines.
 
 For students **coming for one semester**, you must:
 
