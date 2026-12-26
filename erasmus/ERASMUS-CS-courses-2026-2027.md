@@ -192,41 +192,41 @@ The diagram below summarizes the prerequisite and corequisite relationships betw
 
 ```mermaid
 flowchart LR
-  ELEN0040_1["ELEN0040-1"]:::guide
-  ELEN0060_2["ELEN0060-2"]:::guide
-  ELEN0062_1["ELEN0062-1"]:::guide
-  INFO0004_2["INFO0004-2"]:::guide
+  ELEN0040_1["ELEN0040-1<br/>Digital electronics"]:::guide
+  ELEN0060_2["ELEN0060-2<br/>Information and coding theory"]:::guide
+  ELEN0062_1["ELEN0062-1<br/>Introduction to machine learning"]:::guide
+  INFO0004_2["INFO0004-2<br/>Object-oriented programming projects"]:::guide
   INFO0009_2["INFO0009-2<br/>Introduction to Databases"]:::earlier
-  INFO0010_4["INFO0010-4"]:::guide
-  INFO0012_2["INFO0012-2"]:::guide
-  INFO0016_1["INFO0016-1"]:::guide
-  INFO0031_1["INFO0031-1"]:::guide
-  INFO0045_3["INFO0045-3"]:::guide
-  INFO0056_1["INFO0056-1"]:::guide
-  INFO0060_1["INFO0060-1"]:::guide
+  INFO0010_4["INFO0010-4<br/>Introduction to computer networking"]:::guide
+  INFO0012_2["INFO0012-2<br/>Computation structures"]:::guide
+  INFO0016_1["INFO0016-1<br/>Introduction to the theory of computation"]:::guide
+  INFO0031_1["INFO0031-1<br/>Network Engineering"]:::guide
+  INFO0045_3["INFO0045-3<br/>Introduction to computer security"]:::guide
+  INFO0056_1["INFO0056-1<br/>Securing Networks"]:::guide
+  INFO0060_1["INFO0060-1<br/>Introduction to computer systems verification"]:::guide
   INFO0061_4["INFO0061-4<br/>Computers organization"]:::earlier
-  INFO0062_1["INFO0062-1"]:::guide
-  INFO0064_2["INFO0064-2"]:::guide
-  INFO0085_1["INFO0085-1"]:::guide
+  INFO0062_1["INFO0062-1<br/>Object-oriented programming"]:::guide
+  INFO0064_2["INFO0064-2<br/>Embedded systems"]:::guide
+  INFO0085_1["INFO0085-1<br/>Compilers"]:::guide
   INFO0902_1["INFO0902-1<br/>Data structures and algorithms"]:::earlier
-  INFO0940_1["INFO0940-1"]:::guide
+  INFO0940_1["INFO0940-1<br/>Operating systems"]:::guide
   INFO0947_1["INFO0947-1<br/>Complements of computer programming"]:::earlier
-  INFO2049_1["INFO2049-1"]:::guide
-  INFO2055_1["INFO2055-1"]:::guide
-  INFO8004_1["INFO8004-1"]:::guide
-  INFO8006_1["INFO8006-1"]:::guide
-  INFO8010_1["INFO8010-1"]:::guide
-  INFO8011_1["INFO8011-1"]:::guide
-  INFO8012_1["INFO8012-1"]:::guide
-  INFO8013_1["INFO8013-1"]:::guide
-  INFO9012_1["INFO9012-1"]:::guide
-  INFO9014_1["INFO9014-1"]:::guide
-  INFO9015_1["INFO9015-1"]:::guide
-  INFO9016_1["INFO9016-1"]:::guide
-  INFO9023_1["INFO9023-1"]:::guide
-  INFO9030_1["INFO9030-1"]:::guide
-  MATH0006_3["MATH0006-3"]:::guide
-  MATH0462_1["MATH0462-1"]:::guide
+  INFO2049_1["INFO2049-1<br/>Artificial intelligence methods for natural language processing"]:::guide
+  INFO2055_1["INFO2055-1<br/>Embedded systems project"]:::guide
+  INFO8004_1["INFO8004-1<br/>Advanced Machine learning"]:::guide
+  INFO8006_1["INFO8006-1<br/>Introduction to artificial intelligence"]:::guide
+  INFO8010_1["INFO8010-1<br/>Deep learning"]:::guide
+  INFO8011_1["INFO8011-1<br/>Network infrastructures"]:::guide
+  INFO8012_1["INFO8012-1<br/>Digital Forensics"]:::guide
+  INFO8013_1["INFO8013-1<br/>Advanced Computer Security"]:::guide
+  INFO9012_1["INFO9012-1<br/>Parallel Programming"]:::guide
+  INFO9014_1["INFO9014-1<br/>Knowledge representation and reasoning"]:::guide
+  INFO9015_1["INFO9015-1<br/>Logic for Computer Science"]:::guide
+  INFO9016_1["INFO9016-1<br/>Advanced Databases"]:::guide
+  INFO9023_1["INFO9023-1<br/>Machine Learning Systems Design"]:::guide
+  INFO9030_1["INFO9030-1<br/>Explainable Artificial Intelligence"]:::guide
+  MATH0006_3["MATH0006-3<br/>Introduction to numerical analysis"]:::guide
+  MATH0462_1["MATH0462-1<br/>Discrete optimization"]:::guide
   MATH0487_2["MATH0487-2<br/>Elements of statistics"]:::earlier
   MATH0495_1["MATH0495-1<br/>Elements for calculating probabilities"]:::earlier
   MATH0500_1["MATH0500-1<br/>Introduction to numerical algorithmic"]:::earlier

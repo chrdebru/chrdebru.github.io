@@ -206,11 +206,9 @@ def graph(selection, courses):
     node = lambda code: code.replace("-", "_")
     lines = ["```mermaid", "flowchart LR"]
     for code in sorted(used):
-        if code in guide:
-            lines.append(f'  {node(code)}["{code}"]:::guide')
-        else:
-            title = title_of(code, courses, fallback[code]).replace('"', "'")
-            lines.append(f'  {node(code)}["{code}<br/>{title}"]:::earlier')
+        title = title_of(code, courses, fallback.get(code, "")).replace('"', "'")
+        style = "guide" if code in guide else "earlier"
+        lines.append(f'  {node(code)}["{code}<br/>{title}"]:::{style}')
     for corequisite, a, b in edges:
         lines.append(f"  {node(a)} {'-.->' if corequisite else '-->'} {node(b)}")
     dashed = [str(i) for i, edge in enumerate(edges) if edge[0]]
