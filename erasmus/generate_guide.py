@@ -264,7 +264,8 @@ def main():
     output = HERE / f"ERASMUS-CS-courses-{year}.md"
     output.write_text(template.substitute(
         sections, YEAR=year, NEXT_YEAR=f"{start + 1}-{end + 1}", SPRING=end, BASE=base,
-        GRAPH=diagram, NO_REQUISITES=", ".join(link(c, base) for c in isolated),
+        GRAPH=diagram, NO_REQUISITES="\n".join(
+            f"- {link(c, base)} – {title_of(c, courses)}" for c in isolated),
     ), "utf-8")
     print(f"Wrote {output.name} ({len(listed)} courses)")
     compare(HERE / f"ERASMUS-CS-courses-{start - 1}-{start}.md", {c["code"] for c in listed})

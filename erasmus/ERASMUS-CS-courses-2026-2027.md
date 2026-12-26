@@ -282,7 +282,21 @@ flowchart LR
   classDef earlier fill:#fce4c4,stroke:#c97a1a,color:#000,stroke-dasharray:4 3
 ```
 
-The following courses from this guide have no prerequisites or corequisites and are therefore not shown in the graph: [DATS0001-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/DATS0001-1.html), [DATS0002-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/DATS0002-1.html), [ELEN0016-2](https://www.programmes.uliege.be/cocoon/20262027/en/cours/ELEN0016-2.html), [ELEN0449-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/ELEN0449-1.html), [ELEN0450-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/ELEN0450-1.html), [INFO0027-2](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO0027-2.html), [INFO0939-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO0939-1.html), [INFO0948-2](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO0948-2.html), [INFO2051-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO2051-1.html), [INFO8002-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO8002-1.html), [INFO8003-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO8003-1.html), [MATH0461-2](https://www.programmes.uliege.be/cocoon/20262027/en/cours/MATH0461-2.html), [SYST0022-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/SYST0022-1.html).
+The following courses from this guide have no prerequisites or corequisites and are therefore not shown in the graph:
+
+- [DATS0001-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/DATS0001-1.html) – Foundations of data science
+- [DATS0002-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/DATS0002-1.html) – Data visualization
+- [ELEN0016-2](https://www.programmes.uliege.be/cocoon/20262027/en/cours/ELEN0016-2.html) – Computer vision
+- [ELEN0449-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/ELEN0449-1.html) – Computer Vision understanding
+- [ELEN0450-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/ELEN0450-1.html) – Multimedia Systems
+- [INFO0027-2](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO0027-2.html) – Programming techniques
+- [INFO0939-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO0939-1.html) – High performance scientific computing
+- [INFO0948-2](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO0948-2.html) – Introduction to intelligent robotics
+- [INFO2051-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO2051-1.html) – Object-oriented programming on mobile devices
+- [INFO8002-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO8002-1.html) – Topics in Distributed Systems
+- [INFO8003-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/INFO8003-1.html) – Reinforcement learning
+- [MATH0461-2](https://www.programmes.uliege.be/cocoon/20262027/en/cours/MATH0461-2.html) – Introduction to numerical optimization
+- [SYST0022-1](https://www.programmes.uliege.be/cocoon/20262027/en/cours/SYST0022-1.html) – Linear Systems Design
 
 <script type="module">
   // Jekyll outputs the graph as a code block; turn it into a diagram.
@@ -293,6 +307,6 @@ The following courses from this guide have no prerequisites or corequisites and 
   diagram.textContent = code.textContent;
   (code.closest("div.language-mermaid") || code.closest("pre")).replaceWith(diagram);
   mermaid.initialize({ startOnLoad: false, themeVariables: { fontSize: "12px" },
-    flowchart: { useMaxWidth: false, nodeSpacing: 15, rankSpacing: 20, padding: 6 } });
+    flowchart: { useMaxWidth: false, wrappingWidth: 110, nodeSpacing: 15, rankSpacing: 20, padding: 6 } });
   await mermaid.run({ nodes: [diagram] });
 </script>

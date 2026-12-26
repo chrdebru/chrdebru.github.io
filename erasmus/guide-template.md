@@ -119,7 +119,9 @@ The diagram below summarizes the prerequisite and corequisite relationships betw
 
 $GRAPH
 
-The following courses from this guide have no prerequisites or corequisites and are therefore not shown in the graph: $NO_REQUISITES.
+The following courses from this guide have no prerequisites or corequisites and are therefore not shown in the graph:
+
+$NO_REQUISITES
 
 <script type="module">
   // Jekyll outputs the graph as a code block; turn it into a diagram.
@@ -130,6 +132,6 @@ The following courses from this guide have no prerequisites or corequisites and 
   diagram.textContent = code.textContent;
   (code.closest("div.language-mermaid") || code.closest("pre")).replaceWith(diagram);
   mermaid.initialize({ startOnLoad: false, themeVariables: { fontSize: "12px" },
-    flowchart: { useMaxWidth: false, nodeSpacing: 15, rankSpacing: 20, padding: 6 } });
+    flowchart: { useMaxWidth: false, wrappingWidth: 110, nodeSpacing: 15, rankSpacing: 20, padding: 6 } });
   await mermaid.run({ nodes: [diagram] });
 </script>
